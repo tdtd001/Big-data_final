@@ -1,7 +1,6 @@
-# Midterm Report
 
-**Student Name:** Kittakan Phungsuriya
-**Student ID:** 660610859
+**Student Name:** Nuttakorn Nochote
+**Student ID:** 660610866
 **Date:** 30 Mar 2026
 
 ---
